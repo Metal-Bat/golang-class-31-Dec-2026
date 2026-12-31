@@ -12,6 +12,7 @@ We build a small web server by hand: open a TCP connection, read the HTTP reques
 | `web/` | The full workshop project, with every step as its own program |
 | `Go-Workshop.html` | The slides, in English and Persian |
 | `Speaker-Notes.md` | Notes and full code for each slide |
+| [`excersise/`](excersise/README.md) | The exercise after class, in English and Persian |
 
 ## Get started
 
