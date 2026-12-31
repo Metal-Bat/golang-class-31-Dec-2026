@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Party Wall</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <h1>🎉 Party Wall</h1>
+
+  <form method="POST" action="/say">
+    <input name="name" placeholder="Your name" required>
+    <input name="message" placeholder="Say something" required>
+    <button>Send</button>
+  </form>
+
+  <button id="clap">👏 <b id="claps">0</b></button>
+
+  <ul><!--WALL--></ul>
+
+  <h2>What your browser really sent</h2>
+  <pre><!--RAW--></pre>
+</body>
+</html>

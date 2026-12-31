@@ -1,0 +1,21 @@
+body {
+  margin: 0 auto;
+  max-width: 640px;
+  padding: 24px;
+  min-height: 100vh;
+  font: 18px system-ui, sans-serif;
+  color: white;
+  background: linear-gradient(135deg, #5b2be0, #e0398b) fixed;
+}
+form { display: flex; gap: 8px; flex-wrap: wrap; }
+input { flex: 1; min-width: 140px; }
+input, button { padding: 12px; border: 0; border-radius: 12px; font: inherit; }
+button { background: #ffd23f; cursor: pointer; }
+button:active { transform: scale(.94); }
+#clap { margin: 18px 0; font-size: 26px; }
+ul { list-style: none; padding: 0; }
+li { background: #ffffff2e; border-radius: 12px; padding: 12px; margin: 8px 0; }
+h2 { font-size: 16px; }
+pre { background: #0007; border-radius: 12px; padding: 14px; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.fly { position: fixed; bottom: 0; font-size: 40px; pointer-events: none; animation: fly 1.6s ease-out forwards; }
+@keyframes fly { to { transform: translateY(-90vh) rotate(360deg); opacity: 0; } }
